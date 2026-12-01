@@ -29,7 +29,9 @@ Azure Speech로 단어별 발음 평가 실험 중
 
 ### 국내 주요 시험의 성적분포 [![국내 주요 시험의 성적분포 저장소][github-badge]][exams]
 
-진행 중
+데이터시각화 개인 프로젝트 / 2026.11  
+2016–2025년 국내 시험 9종의 공개 성적자료 수집·정제 및 2023년 전후 성적분포 비교  
+107개 지표의 변화와 과거 변동성 분석 / [최종 연구보고서 (PDF)][exams-report]
 
 ## Competitions
 
@@ -52,7 +54,7 @@ MealMeter / 주문 시각과 대기열 정보로 학식 대기시간을 예측�
 **TA** / 세종대학교, 2025.03 ~
 
 [cover]: https://kroki.io/vega/svg/eNq1VFtP2zAU_iuWee2sHNvxpW9tWBVN7dOkTGLag2kCjQgJSlIGQ_z3nZNe6FjHGGJ5SI6_c_v8-TgP_HuZ9ys-diYa8VVRXq56PgaHi5uQ52V9ycdoh3XfdOWPgo953dQFH_HzsLy6bJt1nSN2AhM4lYDwdWivOj7--sD7-xsKvwlYfcSLetnkuH5Aqy9aMgYPfm9DtabIhY8EMGWFySBywqcQRUJlBJwttBKaaY3rWAqXxo4sI1xCFjNOOIaOmDnJdERfK_RcG0zysYiTWGOAB2GYGbxKeGYULq0WNjEGl4gBsxKxgYeLhGVeCTt3VMVRFQzW5DDUcHipjUVMNsSwis6I59kCQGFTZGMyjUEpKCl8AgqwMPJRDCQ2J0LAACKMNeiaA2hkaDzyAmkJdUIyUIZQiQmAJSWLY6ES0MNGBjSWG0oYa2JCPRXDtxnqJoAZu27IZ8dBWxJ24Icy2Iz4IvfIYgmrMgcCkDkWzFAMmQJqKrcoiqUzO-w0JmGsgIwSqRQCmfdCpyBjFIB8GGfpGCzm48GmMoL9UUsA7LCBlaeyEo0okYNaRjK5k81sTeTtMw3UzEmkpHG7qZS00-GNZ8LIGETzTAL6sfUZfxzxi7KqDifvZDaZTWcT_ojPaD-5fXHXH5_cu4NkrbDg_QEAyiEyJB-0-LSu_Xro3dT95-Em7Z0StvhhQlpUt0VfLsOITdoyVCPWhbr70BVtebGr82V7XZ-y6qa9DtXRPU799GOiyXUeuqIq60MK_LrM86p4pkC7roq_KxDDcwmUR-BO_h5zCIGmbXd921z9wuREx9rrGd87v2x-UE-J70NSR68gaaLjHCduak_Nnzmqt4xSPChyyNHKI6O0CMsVnh6bF6Gt6Qd9fKpU9G5Tdd5U-Yv35h9m6q1S4B_yiBanoQ9sUofqviu7_y_EC9fr1VJ8e_wJJ7Qfxg==
-[pitch]: https://github.com/Jun9u/2026-DeepLearningLab-Pitch-Recommender
+[pitch]: https://github.com/Jun9u/MLB-Pitch-Recommender-2026-DeepLearningLab
 [yumocha]: https://github.com/Yumocha/yumocha
 [barumi]: https://github.com/Jun9u/Barumi
 [github-badge]: https://img.shields.io/badge/GitHub-353B44?style=flat&logo=github&logoColor=white
@@ -64,5 +66,6 @@ MealMeter / 주문 시각과 대기열 정보로 학식 대기시간을 예측�
 [event]: https://sw.sejong.ac.kr/sw/notice.do?articleNo=3438&mode=view
 [alom]: https://github.com/TEAM-ALOM
 [insta]: https://www.instagram.com/alomsejong/
-[exams]: https://github.com/Jun9u/2026-DataVisualization-Exam-Score-Distributions
+[exams]: https://github.com/Jun9u/Exam-Score-Distributions-2026-DataVisualization
+[exams-report]: https://github.com/Jun9u/Exam-Score-Distributions-2026-DataVisualization/blob/main/report.pdf
 [fiscal]: https://www.mpb.go.kr/web/main/bbs/b_0001/2599
